@@ -1,0 +1,5 @@
+{
+  "name": "FundAgent AI - 智能合同审核",
+  "description": "基于 Gemini 的智能合同审核平台，自动化处理金融协议的合规检查、风险识别与审计追踪。",
+  "requestFramePermissions": []
+}
